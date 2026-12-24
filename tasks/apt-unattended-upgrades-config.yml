@@ -10,7 +10,7 @@
     ansible.builtin.template:
       src: "{{ unattended_upgrades_config_template }}"
       dest: "{{ unattended_upgrades_config_dst }}"
-      force: true # file will be replaced when contents are different than the source (default) 
+      force: true # file will be replaced when contents are different than the source (default)
       owner: root
       group: root
       mode: u=rw,g=r,o=r
