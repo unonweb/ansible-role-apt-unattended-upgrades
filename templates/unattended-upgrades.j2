@@ -40,13 +40,18 @@ Unattended-Upgrade::MailReport "{{ cfg.mail_report }}";
 // Behavioral Controls
 Unattended-Upgrade::AutoFixInterruptedDpkg "{{ cfg.autofix_interrupted_dpkg | bool | lower }}";
 Unattended-Upgrade::MinimalSteps "{{ cfg.minimal_steps | bool | lower }}";
+Unattended-Upgrade::OnlyOnACPower "{{ cfg.only_on_ac_power | bool | lower }}";
 
-// Cleanup & Maintenance
+// Cleanup
 Unattended-Upgrade::Remove-Unused-Kernel-Packages "{{ cfg.remove_unused_kernel_packages | bool | lower }}";
 Unattended-Upgrade::Remove-New-Unused-Dependencies "{{ cfg.remove_new_unused_dependencies | bool | lower }}";
 Unattended-Upgrade::Remove-Unused-Dependencies "{{ cfg.remove_unused_dependencies | bool | lower }}";
 
-// System
+// Reboot
 Unattended-Upgrade::Automatic-Reboot "{{ cfg.automatic_reboot | bool | lower }}";
+Unattended-Upgrade::Automatic-Reboot-Time "{{ cfg.automatic_reboot_time }}";
+
+// Logs
+Unattended-Upgrade::Verbose "{{ cfg.verbose | bool | lower }}";
+Unattended-Upgrade::Debug "{{ cfg.debug | bool | lower }}";
 Unattended-Upgrade::SyslogEnable "{{ cfg.syslog_enable | bool | lower }}";
-Unattended-Upgrade::OnlyOnACPower "{{ cfg.only_on_ac_power | bool | lower }}";

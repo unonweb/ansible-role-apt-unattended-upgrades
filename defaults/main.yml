@@ -33,20 +33,24 @@ unattended_upgrades_config_defaults:
   # behaviour
   autofix_interrupted_dpkg: true
   minimal_steps: true
+  only_on_ac_power: false
   # cleanup
   remove_unused_kernel_packages: true
   remove_new_unused_dependencies: true
   remove_unused_dependencies: true
-  # system
+  # reboot
   automatic_reboot: false
+  automatic_reboot_time: "02:00"
+  # logs
   syslog_enable: false
-  only_on_ac_power: false
+  debug: false
+  verbose: false
 
 
 # SYSTEMD
 # =======
 unattended_upgrades_systemd_units: []
-# - name: 
+# - name:
 #   type:
 #   state:
 #   enabled:
